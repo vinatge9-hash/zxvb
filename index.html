@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='utf-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1'>
+  <title>PawCare Co. - Gentle Dog Care Services</title>
+  <meta name='description' content='PawCare Co. offers grooming, boarding, and day care for dogs with a warm, professional approach. Serving Nadargul, Telangana, India.'>
+  <script src='https://cdn.tailwindcss.com'></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { brand: '#f59e0b' }
+        }
+      }
+    }
+  </script>
+</head>
+<body class='opacity-0 transition-opacity duration-700'>
+  <!-- Header / Navigation -->
+  <header class='bg-white/70 backdrop-blur sticky top-0 z-50'>
+    <nav class='max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between'>
+      <a href='index.html' class='text-2xl font-bold text-gray-800 transition-all duration-300 ease-in-out'>PawCare Co.</a>
+      <button id='navToggle' class='md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-600 hover:bg-gray-100 transition-all duration-300 ease-in-out' aria-label='Open menu'>
+        <svg class='h-6 w-6' fill='none' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+          <path stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M4 6h16M4 12h16M4 18h16'></path>
+        </svg>
+      </button>
+      <div id='mobileMenu' class='hidden md:flex space-x-6'>
+        <a href='index.html' class='text-gray-700 hover:text-brand transition-all duration-300 ease-in-out'>Home</a>
+        <a href='about.html' class='text-gray-700 hover:text-brand transition-all duration-300 ease-in-out'>About</a>
+        <a href='contact.html' class='text-gray-700 hover:text-brand transition-all duration-300 ease-in-out'>Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section id='home' class='relative min-h-screen flex items-center justify-center text-center overflow-hidden'>
+    <div class='absolute inset-0'>
+      <img src="https://images.unsplash.com/photo-1574708760360-280362d9de33?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3ODkyNDZ8MHwxfHNlYXJjaHwzfHxhJTIwd2FybSUyMGRvZyUyMGdyb29taW5nJTIwc2NlbmUlMjB3aXRoJTIwc29mdCUyMGFtYmllbnQlMjBsaWdodGluZyUyMGFuZCUyMGNvenklMjBkZWNvciUyQyUyMGhpZ2gtcmVzb2x1dGlvbiUyQyUyMGNpbmVtYXRpY3xlbnwwfDB8fHwxNzU4MTM1NjI0fDA&ixlib=rb-4.1.0&q=80&w=1080" alt='PawCare grooming session' class='w-full h-full object-cover'>
+    </div>
+    <div class='absolute inset-0 bg-black/40'></div>
+    <div class='relative z-10 px-6 max-w-4xl'>
+      <h1 class='text-4xl md:text-6xl font-extrabold text-white leading-tight'>
+        Caring for Your <br><span class='text-amber-300'>Best Friend</span><br>Every Day
+      </h1>
+      <p class='mt-6 text-lg text-white/90 max-w-2xl mx-auto'>Premium grooming, boarding, and day care for dogs with a warm, loving approach. Tailored care to fit your pup's needs.</p>
+      <div class='mt-8 flex gap-4 justify-center'>
+        <a href='about.html' class='bg-amber-500 text-white px-6 py-3 rounded-md hover:brightness-110 hover:scale-105 transition-all duration-300 ease-in-out'>View Services</a>
+        <a href='contact.html' class='bg-white text-amber-600 px-6 py-3 rounded-md hover:brightness-110 hover:scale-105 transition-all duration-300 ease-in-out'>Book a Visit</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Preview -->
+  <section id='services' class='py-16 bg-white' aria-labelledby='services-heading'>
+    <div class='max-w-6xl mx-auto px-6'>
+      <h2 id='services-heading' class='text-2xl font-bold mb-6'>Our Core Services</h2>
+      <div class='grid grid-cols-1 md:grid-cols-3 gap-8'>
+        <article class='bg-gray-50 rounded-lg p-6 hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out'>
+          <div class='flex items-center justify-between mb-4'>
+            <h3 class='text-xl font-semibold'>Grooming</h3>
+            <span class='text-amber-500'>🏷</span>
+          </div>
+          <p class='text-gray-700'>Gentle baths, coat care, nail trimming, and breathable styling for a happy pup.</p>
+        </article>
+        <article class='bg-gray-50 rounded-lg p-6 hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out'>
+          <div class='flex items-center justify-between mb-4'>
+            <h3 class='text-xl font-semibold'>Boarding</h3>
+            <span class='text-amber-500'>🏠</span>
+          </div>
+          <p class='text-gray-700'>Safe, supervised overnight care with enrichment and playtime in comfortable kennels.</p>
+        </article>
+        <article class='bg-gray-50 rounded-lg p-6 hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out'>
+          <div class='flex items-center justify-between mb-4'>
+            <h3 class='text-xl font-semibold'>Day Care</h3>
+            <span class='text-amber-500'>🌞</span>
+          </div>
+          <p class='text-gray-700'>Engaging activities, socialization, and safe indoor/outdoor play for energy-friendly pups.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id='testimonials' class='py-16 bg-gray-50 opacity-0 translate-y-6 transition-all duration-700'>
+    <div class='max-w-6xl mx-auto px-6'>
+      <div class='text-center mb-8'>
+        <span class='inline-block rounded-full px-3 py-1 text-sm bg-amber-100 text-amber-700'>Testimonials</span>
+        <h2 class='text-3xl font-bold mt-2'>What Our Clients Say</h2>
+      </div>
+      <div class='grid grid-cols-1 md:grid-cols-3 gap-8'>
+        <!-- Card 1 -->
+        <article class='bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out p-6'>
+          <div class='flex items-center mb-2 text-amber-500'>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mr-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+          </div>
+          <blockquote class='text-gray-700'>“PawCare Co. gave my dog Luna the gentlest grooming ever. She looks fantastic!”</blockquote>
+          <p class='mt-4 font-semibold'>Anika R., Mumbai</p>
+        </article>
+        <!-- Card 2 -->
+        <article class='bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out p-6'>
+          <div class='flex items-center mb-2 text-amber-500'>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mr-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+          </div>
+          <blockquote class='text-gray-700'>“Fantastic boarding care. Daily updates and plenty of playtime for our energetic terrier, Max.”</blockquote>
+          <p class='mt-4 font-semibold'>Mohit S., Hyderabad</p>
+        </article>
+        <!-- Card 3 -->
+        <article class='bg-white rounded-lg shadow-md hover:shadow-xl hover:scale-[1.03] transition-all duration-300 ease-in-out p-6'>
+          <div class='flex items-center mb-2 text-amber-500'>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mr-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+            <svg width='20' height='20' fill='currentColor' viewBox='0 0 24 24' class='mx-1'>
+              <path d='M12 17.3l-6.18 3.73 1.64-7.19L1 9.97l7.19-.62L12 2l3.81 7.35 7.19-.62-6.46 4.87 1.64 7.19z'/>
+            </svg>
+          </div>
+          <blockquote class='text-gray-700'>“Our rescue pup was nervous at first, but PawCare Co. helped him settle in quickly during day care.”</blockquote>
+          <p class='mt-4 font-semibold'>Priya K., Pune</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (short promo) within homepage for flow -->
+  <section class='py-16 bg-white' aria-labelledby='about-promo'>
+    <div class='max-w-5xl mx-auto px-6 text-center'>
+      <h2 id='about-promo' class='text-2xl font-bold mb-2'>Why PawCare Co.?</h2>
+      <p class='text-gray-700'>We combine professional care with a genuine love for dogs. Located in Nadargul, Telangana, India, we keep your pup safe, happy, and healthy while you’re away.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class='bg-gray-900 text-gray-100'>
+    <div class='max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-3 gap-8'>
+      <div>
+        <h4 class='text-xl font-semibold mb-2'>PawCare Co.</h4>
+        <p>Serving Nadargul, Telangana, India. We care for your dogs as part of our family.</p>
+      </div>
+      <nav aria-label='Footer quick links'>
+        <ul class='space-y-2'>
+          <li><a href='index.html' class='hover:underline transition-all duration-300'>Home</a></li>
+          <li><a href='about.html' class='hover:underline transition-all duration-300'>About</a></li>
+          <li><a href='contact.html' class='hover:underline transition-all duration-300'>Contact</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h4 class='text-xl font-semibold mb-2'>Newsletter</h4>
+        <form class='flex flex-col sm:flex-row gap-2'>
+          <input aria-label='Email address' type='email' placeholder='Your email' class='w-full px-3 py-2 rounded-md bg-gray-800 text-white outline-none' />
+          <button type='submit' class='px-4 py-2 rounded-md bg-amber-500 text-white hover:brightness-110 transition-all duration-300'>Subscribe</button>
+        </form>
+      </div>
+    </div>
+    <hr class='border-gray-700'>
+    <p class='text-center py-4'>&copy; 2025 PawCare Co. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const navToggle = document.getElementById('navToggle');
+    const mobileMenu = document.getElementById('mobileMenu');
+    if(navToggle){
+      navToggle.addEventListener('click', () => {
+        const expanded = navToggle.getAttribute('aria-expanded') === 'true';
+        navToggle.setAttribute('aria-expanded', String(!expanded));
+        mobileMenu.classList.toggle('hidden');
+      });
+    }
+
+    // Fade-in on load
+    window.addEventListener('load', () => {
+      document.body.classList.remove('opacity-0');
+      document.body.classList.add('opacity-100');
+    });
+
+    // Scroll reveal for sections below hero
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if(entry.isIntersecting){
+          entry.target.classList.remove('opacity-0', 'translate-y-6');
+          entry.target.classList.add('opacity-100', 'translate-y-0');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.2 });
+
+    document.querySelectorAll('.opacity-0').forEach((el) => observer.observe(el));
+  </script>
+</body>
+</html>
